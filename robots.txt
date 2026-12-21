@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rojerchen.github.io/sitemap-index.xml
